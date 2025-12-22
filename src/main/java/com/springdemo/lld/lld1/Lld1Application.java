@@ -28,13 +28,24 @@ public class Lld1Application {
 
         //SpringApplication.run(Lld1Application.class, args);*/
 
+       //System.out.println(st.name);
 
 
-        Student st1 =new Student("Keerthi", 23, "LLD");
+        Student s =new Student("keerthi", 23, "LLD1");
 
-        System.out.println(st1.name);
-        System.out.println(st1.age);
-        System.out.println(st1.company);
+
+        System.out.println(s.name);
+        System.out.println(s.age);
+        System.out.println(s.company);
+
+        //System.out.println(@833);
+
+        Student stcopy = new Student(s);
+        System.out.println(stcopy.name);
+        System.out.println(stcopy.age);
+        System.out.println(stcopy.company);
+
+
 
     }
 

@@ -4,15 +4,27 @@ public class Student {
 
     public String name;
     int age;
-    double psp;
+    double psp;     
     String batch;
     String company;
 
-   Student( String name, int age, String batch){
+   public Student( String name, int age, String batch){
 
        this.name =name;
        this.age = age;
        this.company = batch;
 
    }
+
+  Student( Student st)
+   {
+       this.name = st.name;
+       this.age = st.age;
+       this.company = st.company;
+
+   }
+
+
+
+
 }
